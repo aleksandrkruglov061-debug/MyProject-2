@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "квест игра": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
